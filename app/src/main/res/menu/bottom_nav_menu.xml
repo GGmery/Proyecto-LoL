@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/championListFragment"
+        android:title="Champions"
+        android:icon="@android:drawable/ic_menu_gallery"/>
+    <item
+        android:id="@+id/championSearchFragment"
+        android:title="Búsqueda"
+        android:icon="@android:drawable/ic_menu_search"/>
+</menu>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/championListFragment">
+
+    <fragment
+        android:id="@+id/championListFragment"
+        android:name="es.ggmery.leagueoflegends.ui.ChampionListFragment"
+        android:label="Champions" >
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/championDetailFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:popEnterAnim="@anim/slide_in_left"/>
+        <argument
+            android:name="championId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/championDetailFragment"
+        android:name="es.ggmery.leagueoflegends.ui.ChampionDetailFragment"
+        android:label="Detalle"/>
+
+    <fragment
+        android:id="@+id/championSearchFragment"
+        android:name="es.ggmery.leagueoflegends.ui.ChampionSearchFragment"
+        android:label="Búsqueda" >
+        <argument android:name="championId" app:argType="string" />
+    </fragment>
+
+</navigation>
